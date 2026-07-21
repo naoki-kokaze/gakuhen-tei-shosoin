@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  正倉院文書 日付解決空間 standOff 注記
+  パターン: 年省略形
+  生成日  : 2026-05-25
+  根拠    : 条件D実験（claude-sonnet-4-6, ±15枚コンテキスト）
+  件数    : 25件（紙をまたぐ依存 12件 / 同一紙解決 13件）
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>正倉院文書 日付解決空間 standOff 注記（年省略形）</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>研究用中間成果物。公開前に人間研究者による検証を要する。</p>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="dai12">大日本古文書 dai12.xml（天平勝宝期〜）</bibl>
+          <bibl xml:id="dai13">大日本古文書 dai13.xml（天平宝字期〜）</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+
+      <!-- LLM を責任主体として登録 -->
+      <appInfo>
+        <application xml:id="llm-sonnet4-6"
+                     ident="claude-sonnet-4-6"
+                     version="4.6"
+                     when="2026-05-25">
+          <label>Claude Sonnet 4.6 (Anthropic)</label>
+          <desc>条件D実験：前後±15枚コンテキストによる日付正規化・根拠紙同定。
+                JSON出力形式: normalized_date / confidence / evidence_paper_ids。</desc>
+        </application>
+      </appInfo>
+
+      <!-- 人間研究者を登録 -->
+      <appInfo>
+        <application xml:id="editor-NK">
+          <label>小風尚樹</label>
+          <desc>LLM 出力の検証・修正・standOff 生成スクリプト作成担当。</desc>
+        </application>
+      </appInfo>
+
+      <editorialDecl>
+        <p>日付マークアップは選択的。根拠日付（anchor）および省略形日付（abbreviated）
+           のみを対象とし、完全形日付でかつ根拠・省略のいずれにも該当しないものは省略する。
+           選択基準は LLM の evidence_paper_ids 出力に従う。</p>
+        <p>参照先は *_annotated.xml（add_xmlid.py 生成済み）。&lt;BR&gt; および &lt;紙&gt; の @xml:id による直接参照。</p>
+      </editorialDecl>
+
+    </encodingDesc>
+  </teiHeader>
+
+  <standOff>
+
+  <!-- ============================================================
+       1. 日付解決依存関係（紙をまたぐ 12 件）
+       active  = 根拠紙（year/month 情報を提供する紙）
+       passive = 対象紙（省略形日付を含む紙）
+  ============================================================= -->
+  <listRelation type="dateResolutionDependency" n="年省略形">
+
+    <!-- id=2 | 正規化: 天平勝宝六年八月二日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-2-kid610270021"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid610270011"
+              passive="dai13_annotated.xml#kid610270021"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=23 | 正規化: 天平宝字二年八月三日 | 根拠紙: 3 件 -->
+    <relation xml:id="drd-23-kid607050131"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608060051 dai13_annotated.xml#kid607050011 dai13_annotated.xml#kid643050032"
+              passive="dai13_annotated.xml#kid607050131"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=30 | 正規化: 天平宝字二年八月三日 | 根拠紙: 2 件 -->
+    <relation xml:id="drd-30-kid608080031"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608080011 dai13_annotated.xml#kid638070101"
+              passive="dai13_annotated.xml#kid608080031"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=37 | 正規化: 天平勝宝七歳八月廿八日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-37-kid615040071"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid615040091"
+              passive="dai13_annotated.xml#kid615040071"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=46 | 正規化: 天平宝字二年八月四日 | 根拠紙: 3 件 -->
+    <relation xml:id="drd-46-kid607060041"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608060041 dai13_annotated.xml#kid634100092 dai13_annotated.xml#kid607060011"
+              passive="dai13_annotated.xml#kid607060041"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=55 | 正規化: 天平宝字二年七月一日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-55-kid608130021"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608130011"
+              passive="dai13_annotated.xml#kid608130021"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=63 | 正規化: 天平宝字二年八月五日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-63-kid607060321"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608040011"
+              passive="dai13_annotated.xml#kid607060321"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=74 | 正規化: 天平勝宝四年六月一日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-74-kid616050011"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai12_annotated.xml#kid603100122"
+              passive="dai12_annotated.xml#kid616050011"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=77 | 正規化: 天平宝字二年八月九日 | 根拠紙: 3 件 -->
+    <relation xml:id="drd-77-kid607060011"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid634100062 dai13_annotated.xml#kid608070011 dai13_annotated.xml#kid608100011"
+              passive="dai13_annotated.xml#kid607060011"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=79 | 正規化: 天平宝字二年八月七日 | 根拠紙: 1 件 -->
+    <relation xml:id="drd-79-kid607060331"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid608040011"
+              passive="dai13_annotated.xml#kid607060331"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=84 | 正規化: 天平宝字二年八月二日 | 根拠紙: 3 件 -->
+    <relation xml:id="drd-84-kid607050151"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai13_annotated.xml#kid643050032 dai13_annotated.xml#kid608190102 dai13_annotated.xml#kid607050011"
+              passive="dai13_annotated.xml#kid607050151"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=96 | 正規化: 天平勝宝五年七月六日 | 根拠紙: 4 件 -->
+    <relation xml:id="drd-96-kid637050111"
+              type="dateResolutionDependency"
+              subtype="year-omitted"
+              active="dai12_annotated.xml#kid637050081 dai12_annotated.xml#kid637050091 dai12_annotated.xml#kid637050071 dai12_annotated.xml#kid637050131"
+              passive="dai12_annotated.xml#kid637050111"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+  </listRelation>
+
+  <!-- ============================================================
+       2. 日付注記（全 25 件）
+       target = 省略形日付が記された <BR> への参照（直接ID参照（#xml:id））
+  ============================================================= -->
+  <listAnnotation type="dateNormalization" n="年省略形">
+
+    <annotation xml:id="ann-2"
+               target="dai13_annotated.xml#dai13_pg0075_0011"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月二日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝六年八月二日</note>
+
+        <note type="anchor-papers">kid:610270011</note>
+    </annotation>
+
+    <annotation xml:id="ann-5"
+               target="dai13_annotated.xml#dai13_pg0193_0004"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">十二月十八日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平廿年十二月十八日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-17"
+               target="dai13_annotated.xml#dai13_pg0358_0014"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月五日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月五日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-20"
+               target="dai13_annotated.xml#dai13_pg0239_0006"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月廿一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年七月廿一日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-21"
+               target="dai13_annotated.xml#dai13_pg0155_0009"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">九月六日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝七歳九月六日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-23"
+               target="dai13_annotated.xml#dai13_pg0448_0001"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月三日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月三日</note>
+
+        <note type="anchor-papers">kid:608060051, kid:607050011, kid:643050032</note>
+    </annotation>
+
+    <annotation xml:id="ann-30"
+               target="dai13_annotated.xml#dai13_pg0361_0002"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月三日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月三日</note>
+
+        <note type="anchor-papers">kid:608080011, kid:638070101</note>
+    </annotation>
+
+    <annotation xml:id="ann-37"
+               target="dai13_annotated.xml#dai13_pg0196_0007"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月廿八日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝七歳八月廿八日</note>
+
+        <note type="anchor-papers">kid:615040091</note>
+    </annotation>
+
+    <annotation xml:id="ann-46"
+               target="dai13_annotated.xml#dai13_pg0390_0011"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月四日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月四日</note>
+
+        <note type="anchor-papers">kid:608060041, kid:634100092, kid:607060011</note>
+    </annotation>
+
+    <annotation xml:id="ann-51"
+               target="dai12_annotated.xml#dai12_pg0320_0013"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四月十日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年四月十日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-54"
+               target="dai13_annotated.xml#dai13_pg0219_0007"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四月七日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝九歳四月七日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-55"
+               target="dai13_annotated.xml#dai13_pg0321_0001"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年七月一日</note>
+
+        <note type="anchor-papers">kid:608130011</note>
+    </annotation>
+
+    <annotation xml:id="ann-56"
+               target="dai13_annotated.xml#dai13_pg0200_0012"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月八日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝八歳七月八日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-57"
+               target="dai13_annotated.xml#dai13_pg0240_0001"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月十八日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年七月十八日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-63"
+               target="dai13_annotated.xml#dai13_pg0398_0006"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月五日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月五日</note>
+
+        <note type="anchor-papers">kid:608040011</note>
+    </annotation>
+
+    <annotation xml:id="ann-69"
+               target="dai13_annotated.xml#dai13_pg0169_0013"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月廿九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝八歳七月廿九日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-72"
+               target="dai12_annotated.xml#dai12_pg0280_0010"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月七日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年八月七日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-74"
+               target="dai12_annotated.xml#dai12_pg0310_0013"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">六月一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年六月一日</note>
+
+        <note type="anchor-papers">kid:603100122</note>
+    </annotation>
+
+    <annotation xml:id="ann-77"
+               target="dai13_annotated.xml#dai13_pg0387_0004"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月九日</note>
+
+        <note type="anchor-papers">kid:634100062, kid:608070011, kid:608100011</note>
+    </annotation>
+
+    <annotation xml:id="ann-79"
+               target="dai13_annotated.xml#dai13_pg0399_0004"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月七日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月七日</note>
+
+        <note type="anchor-papers">kid:608040011</note>
+    </annotation>
+
+    <annotation xml:id="ann-84"
+               target="dai13_annotated.xml#dai13_pg0453_0001"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月二日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年八月二日</note>
+
+        <note type="anchor-papers">kid:643050032, kid:608190102, kid:607050011</note>
+    </annotation>
+
+    <annotation xml:id="ann-87"
+               target="dai13_annotated.xml#dai13_pg0239_0008"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月廿四日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年七月廿四日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-89"
+               target="dai13_annotated.xml#dai13_pg0074_0007"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月四日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝六年八月四日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-90"
+               target="dai13_annotated.xml#dai13_pg0074_0006"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">八月一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝六年八月一日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-96"
+               target="dai12_annotated.xml#dai12_pg0339_0005"
+               type="date-abbreviated"
+               subtype="year-omitted"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">七月六日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年七月六日</note>
+
+        <note type="anchor-papers">kid:637050081, kid:637050091, kid:637050071, kid:637050131</note>
+    </annotation>
+
+  </listAnnotation>
+
+  </standOff>
+
+</TEI>

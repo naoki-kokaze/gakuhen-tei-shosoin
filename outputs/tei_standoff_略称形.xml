@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  正倉院文書 日付解決空間 standOff 注記
+  パターン: 略称形
+  生成日  : 2026-05-25
+  根拠    : 条件D実験（claude-sonnet-4-6, ±15枚コンテキスト）
+  件数    : 20件（紙をまたぐ依存 13件 / 同一紙解決 7件）
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>正倉院文書 日付解決空間 standOff 注記（略称形）</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>研究用中間成果物。公開前に人間研究者による検証を要する。</p>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl>
+          <bibl xml:id="dai12">大日本古文書 dai12.xml（天平勝宝期〜）</bibl>
+          <bibl xml:id="dai13">大日本古文書 dai13.xml（天平宝字期〜）</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+
+      <!-- LLM を責任主体として登録 -->
+      <appInfo>
+        <application xml:id="llm-sonnet4-6"
+                     ident="claude-sonnet-4-6"
+                     version="4.6"
+                     when="2026-05-25">
+          <label>Claude Sonnet 4.6 (Anthropic)</label>
+          <desc>条件D実験：前後±15枚コンテキストによる日付正規化・根拠紙同定。
+                JSON出力形式: normalized_date / confidence / evidence_paper_ids。</desc>
+        </application>
+      </appInfo>
+
+      <!-- 人間研究者を登録 -->
+      <appInfo>
+        <application xml:id="editor-NK">
+          <label>小風尚樹</label>
+          <desc>LLM 出力の検証・修正・standOff 生成スクリプト作成担当。</desc>
+        </application>
+      </appInfo>
+
+      <editorialDecl>
+        <p>日付マークアップは選択的。根拠日付（anchor）および省略形日付（abbreviated）
+           のみを対象とし、完全形日付でかつ根拠・省略のいずれにも該当しないものは省略する。
+           選択基準は LLM の evidence_paper_ids 出力に従う。</p>
+        <p>ソース XML の &lt;BR&gt; 要素は @xml:id を持たないため、XPointer 記法
+           ( xptr(//BR[@n='...']) ) で参照する。完全なリンク解決には
+           dai12.xml / dai13.xml への @xml:id 付与が別途必要。</p>
+      </editorialDecl>
+
+    </encodingDesc>
+  </teiHeader>
+
+  <standOff>
+
+  <!-- ============================================================
+       1. 日付解決依存関係（紙をまたぐ 13 件）
+       active  = 根拠紙（year/month 情報を提供する紙）
+       passive = 対象紙（省略形日付を含む紙）
+  ============================================================= -->
+  <listRelation type="dateResolutionDependency" n="略称形">
+
+    <!-- id=4 | 正規化: 天平勝宝五年三月十一日 | 距離: 1 根拠紙 -->
+    <relation xml:id="drd-4-kid500340041"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='609060021'])"
+              passive="dai12.xml#xptr(//紙[@kid='500340041'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=11 | 正規化: 天平勝宝四年十一月一日 | 距離: 3 根拠紙 -->
+    <relation xml:id="drd-11-kid638030061"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='638030041']) dai12.xml#xptr(//紙[@kid='638030051']) dai12.xml#xptr(//紙[@kid='638030071'])"
+              passive="dai12.xml#xptr(//紙[@kid='638030061'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=26 | 正規化: 天平勝宝五年五月廿九日 | 距離: 4 根拠紙 -->
+    <relation xml:id="drd-26-kid628130051"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='628130071']) dai12.xml#xptr(//紙[@kid='628130081']) dai12.xml#xptr(//紙[@kid='640010922']) dai12.xml#xptr(//紙[@kid='640010912'])"
+              passive="dai12.xml#xptr(//紙[@kid='628130051'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=41 | 正規化: 天平勝宝五年正月十二日 | 距離: 2 根拠紙 -->
+    <relation xml:id="drd-41-kid637050071"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='637050081']) dai12.xml#xptr(//紙[@kid='637050061'])"
+              passive="dai12.xml#xptr(//紙[@kid='637050071'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=47 | 正規化: 天平勝宝四年十月廿八日 | 距離: 3 根拠紙 -->
+    <relation xml:id="drd-47-kid616010091"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='615060031']) dai12.xml#xptr(//紙[@kid='637090281']) dai12.xml#xptr(//紙[@kid='634060112'])"
+              passive="dai12.xml#xptr(//紙[@kid='616010091'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=50 | 正規化: 天平勝宝五年三月十四日 | 距離: 3 根拠紙 -->
+    <relation xml:id="drd-50-kid628170031"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='624030011']) dai12.xml#xptr(//紙[@kid='628170011']) dai12.xml#xptr(//紙[@kid='628170041'])"
+              passive="dai12.xml#xptr(//紙[@kid='628170031'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=61 | 正規化: 天平感宝元年七月廿三日 | 距離: 1 根拠紙 -->
+    <relation xml:id="drd-61-kid602110011"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='602110021'])"
+              passive="dai12.xml#xptr(//紙[@kid='602110011'])"
+              resp="#llm-sonnet4-6"
+              cert="low"/>
+
+    <!-- id=66 | 正規化: 天平勝宝四年十月十日 | 距離: 1 根拠紙 -->
+    <relation xml:id="drd-66-kid634070021"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='634070011'])"
+              passive="dai12.xml#xptr(//紙[@kid='634070021'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=70 | 正規化: 天平勝宝四年六月廿九日 | 距離: 5 根拠紙 -->
+    <relation xml:id="drd-70-kid638030011"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='638030021']) dai12.xml#xptr(//紙[@kid='624030062']) dai12.xml#xptr(//紙[@kid='624030082']) dai12.xml#xptr(//紙[@kid='638030031']) dai12.xml#xptr(//紙[@kid='638030041'])"
+              passive="dai12.xml#xptr(//紙[@kid='638030011'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=75 | 正規化: 天平勝宝五年正月廿六日 | 距離: 1 根拠紙 -->
+    <relation xml:id="drd-75-kid616070081"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='616070071'])"
+              passive="dai12.xml#xptr(//紙[@kid='616070081'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=83 | 正規化: 天平勝宝四年正月廿六日 | 距離: 6 根拠紙 -->
+    <relation xml:id="drd-83-kid623050491"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='644100191']) dai12.xml#xptr(//紙[@kid='614030051']) dai12.xml#xptr(//紙[@kid='616070141']) dai12.xml#xptr(//紙[@kid='603100081']) dai12.xml#xptr(//紙[@kid='637020081']) dai12.xml#xptr(//紙[@kid='606070011'])"
+              passive="dai12.xml#xptr(//紙[@kid='623050491'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=88 | 正規化: 天平勝宝四年正月廿六日 | 距離: 6 根拠紙 -->
+    <relation xml:id="drd-88-kid623050491"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='644100191']) dai12.xml#xptr(//紙[@kid='614030061']) dai12.xml#xptr(//紙[@kid='616070141']) dai12.xml#xptr(//紙[@kid='603100081']) dai12.xml#xptr(//紙[@kid='637020081']) dai12.xml#xptr(//紙[@kid='606070011'])"
+              passive="dai12.xml#xptr(//紙[@kid='623050491'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+    <!-- id=92 | 正規化: 天平勝宝三年十二月十日 | 距離: 4 根拠紙 -->
+    <relation xml:id="drd-92-kid624040022"
+              type="dateResolutionDependency"
+              subtype="era-abbreviated"
+              active="dai12.xml#xptr(//紙[@kid='627030221']) dai12.xml#xptr(//紙[@kid='627030231']) dai12.xml#xptr(//紙[@kid='616010051']) dai12.xml#xptr(//紙[@kid='642020351'])"
+              passive="dai12.xml#xptr(//紙[@kid='624040022'])"
+              resp="#llm-sonnet4-6"
+              cert="high"/>
+
+  </listRelation>
+
+  <!-- ============================================================
+       2. 日付注記（全 20 件）
+       target = 省略形日付が記された <BR> 行への XPointer
+  ============================================================= -->
+  <listAnnotation type="dateNormalization" n="略称形">
+
+    <annotation xml:id="ann-1"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0202_0009'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年二月四日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年二月四日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-4"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0423_0012'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年三月十一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年三月十一日</note>
+
+        <note type="anchor-papers">kid:609060021</note>
+    </annotation>
+
+    <annotation xml:id="ann-6"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0405_0015'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年八月廿九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年八月廿九日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-11"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0307_0014'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年十一月一日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年十一月一日</note>
+
+        <note type="anchor-papers">kid:638030041, kid:638030051, kid:638030071</note>
+    </annotation>
+
+    <annotation xml:id="ann-26"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0165_0010'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年五月廿九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年五月廿九日</note>
+
+        <note type="anchor-papers">kid:628130071, kid:628130081, kid:640010922, kid:640010912</note>
+    </annotation>
+
+    <annotation xml:id="ann-40"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0378_0005'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年九月十九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年九月十九日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-41"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0336_0005'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年正月十二日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年正月十二日</note>
+
+        <note type="anchor-papers">kid:637050081, kid:637050061</note>
+    </annotation>
+
+    <annotation xml:id="ann-42"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0260_0002'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">十九年九月廿三日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平十九年九月廿三日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-47"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0385_0010'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年十月廿八日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年十月廿八日</note>
+
+        <note type="anchor-papers">kid:615060031, kid:637090281, kid:634060112</note>
+    </annotation>
+
+    <annotation xml:id="ann-50"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0359_0008'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年三月十四日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年三月十四日</note>
+
+        <note type="anchor-papers">kid:624030011, kid:628170011, kid:628170041</note>
+    </annotation>
+
+    <annotation xml:id="ann-61"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0259_0005'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="low">
+      <note type="original">元年七月廿三日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="low">天平感宝元年七月廿三日</note>
+
+        <note type="anchor-papers">kid:602110021</note>
+    </annotation>
+
+    <annotation xml:id="ann-66"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0278_0010'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年十月十日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年十月十日</note>
+
+        <note type="anchor-papers">kid:634070011</note>
+    </annotation>
+
+    <annotation xml:id="ann-70"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0301_0013'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年六月廿九日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年六月廿九日</note>
+
+        <note type="anchor-papers">kid:638030021, kid:624030062, kid:624030082, kid:638030031, kid:638030041</note>
+    </annotation>
+
+    <annotation xml:id="ann-75"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0387_0016'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年正月廿六日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年正月廿六日</note>
+
+        <note type="anchor-papers">kid:616070071</note>
+    </annotation>
+
+    <annotation xml:id="ann-80"
+               target="dai13.xml#xptr(//BR[@n='dai13_pg0150_0004'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年六月十二日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年六月十二日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-82"
+               target="dai13.xml#xptr(//BR[@n='dai13_pg0364_0004'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">二年七月五日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平宝字二年七月五日</note>
+
+    </annotation>
+
+    <annotation xml:id="ann-83"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0217_0002'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年正月廿六日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年正月廿六日</note>
+
+        <note type="anchor-papers">kid:644100191, kid:614030051, kid:616070141, kid:603100081, kid:637020081, kid:606070011</note>
+    </annotation>
+
+    <annotation xml:id="ann-88"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0216_0012'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">四年正月廿六日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝四年正月廿六日</note>
+
+        <note type="anchor-papers">kid:644100191, kid:614030061, kid:616070141, kid:603100081, kid:637020081, kid:606070011</note>
+    </annotation>
+
+    <annotation xml:id="ann-92"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0182_0013'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">三年十二月十日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝三年十二月十日</note>
+
+        <note type="anchor-papers">kid:627030221, kid:627030231, kid:616010051, kid:642020351</note>
+    </annotation>
+
+    <annotation xml:id="ann-93"
+               target="dai12.xml#xptr(//BR[@n='dai12_pg0439_0014'])"
+               type="date-abbreviated"
+               subtype="era-abbreviated"
+               resp="#llm-sonnet4-6"
+               cert="high">
+      <note type="original">五年五月廿三日</note>
+
+        <note type="normalized" resp="#llm-sonnet4-6" cert="high">天平勝宝五年五月廿三日</note>
+
+    </annotation>
+
+  </listAnnotation>
+
+  </standOff>
+
+</TEI>

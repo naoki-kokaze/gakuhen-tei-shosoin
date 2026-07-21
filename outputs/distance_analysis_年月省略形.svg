@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420">
+<rect width="100%" height="100%" fill="#fafafa"/>
+<text x="340" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">年月省略形 条件D 根拠紙までの実測距離分布（22件）</text>
+<line x1="60" y1="60" x2="60" y2="350" stroke="#555" stroke-width="1.5"/>
+<line x1="60" y1="350" x2="640" y2="350" stroke="#555" stroke-width="1.5"/>
+<text x="50" y="205" text-anchor="middle" font-size="12" fill="#555" transform="rotate(-90,50,205)">件数</text>
+<text x="350" y="410" text-anchor="middle" font-size="12" fill="#555">対象紙から根拠紙までの距離（枚数）</text>
+<line x1="56" y1="350.0" x2="640" y2="350.0" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="354.0" text-anchor="end" font-size="11" fill="#555">0</text>
+<line x1="56" y1="297.27272727272725" x2="640" y2="297.27272727272725" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="301.27272727272725" text-anchor="end" font-size="11" fill="#555">1</text>
+<line x1="56" y1="244.54545454545456" x2="640" y2="244.54545454545456" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="248.54545454545456" text-anchor="end" font-size="11" fill="#555">2</text>
+<line x1="56" y1="191.8181818181818" x2="640" y2="191.8181818181818" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="195.8181818181818" text-anchor="end" font-size="11" fill="#555">3</text>
+<line x1="56" y1="139.0909090909091" x2="640" y2="139.0909090909091" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="143.0909090909091" text-anchor="end" font-size="11" fill="#555">4</text>
+<line x1="56" y1="86.36363636363637" x2="640" y2="86.36363636363637" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="52" y="90.36363636363637" text-anchor="end" font-size="11" fill="#555">5</text>
+<rect x="62.7" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="78.7" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="78.7" y="368" text-anchor="middle" font-size="11" fill="#555">0</text>
+<rect x="100.1" y="191.8" width="32" height="158.2" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="116.1" y="187.8" text-anchor="middle" font-size="11" fill="#2e7d32">3</text>
+<rect x="100.1" y="86.4" width="32" height="105.5" fill="#f44336" opacity="0.85" rx="2"/>
+<text x="116.1" y="82.4" text-anchor="middle" font-size="11" fill="#c62828">2</text>
+<text x="116.1" y="368" text-anchor="middle" font-size="11" fill="#555">1</text>
+<rect x="137.5" y="139.1" width="32" height="210.9" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="153.5" y="135.1" text-anchor="middle" font-size="11" fill="#2e7d32">4</text>
+<text x="153.5" y="368" text-anchor="middle" font-size="11" fill="#555">2</text>
+<rect x="175.0" y="244.5" width="32" height="105.5" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="191.0" y="240.5" text-anchor="middle" font-size="11" fill="#2e7d32">2</text>
+<text x="191.0" y="368" text-anchor="middle" font-size="11" fill="#555">3</text>
+<rect x="212.4" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="228.4" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="228.4" y="368" text-anchor="middle" font-size="11" fill="#555">4</text>
+<rect x="249.8" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="265.8" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="265.8" y="368" text-anchor="middle" font-size="11" fill="#555">5</text>
+<text x="303.2" y="368" text-anchor="middle" font-size="11" fill="#555">6</text>
+<rect x="324.6" y="244.5" width="32" height="105.5" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="340.6" y="240.5" text-anchor="middle" font-size="11" fill="#2e7d32">2</text>
+<text x="340.6" y="368" text-anchor="middle" font-size="11" fill="#555">7</text>
+<rect x="362.1" y="191.8" width="32" height="158.2" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="378.1" y="187.8" text-anchor="middle" font-size="11" fill="#2e7d32">3</text>
+<text x="378.1" y="368" text-anchor="middle" font-size="11" fill="#555">8</text>
+<text x="415.5" y="368" text-anchor="middle" font-size="11" fill="#555">9</text>
+<rect x="436.9" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="452.9" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="452.9" y="368" text-anchor="middle" font-size="11" fill="#555">10</text>
+<rect x="474.3" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="490.3" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="490.3" y="368" text-anchor="middle" font-size="11" fill="#555">11</text>
+<text x="527.7" y="368" text-anchor="middle" font-size="11" fill="#555">12</text>
+<text x="565.2" y="368" text-anchor="middle" font-size="11" fill="#555">13</text>
+<rect x="586.6" y="297.3" width="32" height="52.7" fill="#4caf50" opacity="0.85" rx="2"/>
+<text x="602.6" y="293.3" text-anchor="middle" font-size="11" fill="#2e7d32">1</text>
+<text x="602.6" y="368" text-anchor="middle" font-size="11" fill="#555">14</text>
+<polyline points="78.7,297.3 116.1,139.1 153.5,-71.8 191.0,-177.3 228.4,-230.0 265.8,-282.7 303.2,-282.7 340.6,-388.2 378.1,-546.4 415.5,-546.4 452.9,-599.1 490.3,-651.8 527.7,-651.8 565.2,-651.8 602.6,-704.5" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="6,3" opacity="0.8"/>
+<text x="610.6" y="-704.5" font-size="11" fill="#1565c0">累積20件</text>
+<rect x="510" y="72" width="12" height="12" fill="#4caf50" rx="2"/>
+<text x="526" y="82" font-size="11" fill="#333">正解（20件）</text>
+<rect x="510" y="90" width="12" height="12" fill="#f44336" rx="2"/>
+<text x="526" y="100" font-size="11" fill="#333">誤答（2件）</text>
+<line x1="510" y1="114" x2="522" y2="114" stroke="#1565c0" stroke-width="2" stroke-dasharray="4,2"/>
+<text x="526" y="118" font-size="11" fill="#333">正解累積</text>
+</svg>

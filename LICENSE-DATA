@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This license applies to the contents of outputs/, docs/, and publications/
+(gold standard, LLM predictions, evaluation results, figures, annotation
+guidelines, and the poster) — not to the contents of scripts/, which are
+licensed under MIT (see LICENSE).
+
+You are free to share and adapt this material for any purpose, even
+commercially, under the following terms:
+
+- Attribution — You must give appropriate credit to Naoki Kokaze, Satoru
+  Nakamura, Ayano Kokaze, and Makoto Goto, provide a link to this license,
+  and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note: this license covers the derived annotations and results produced by
+this project. It does not extend to the underlying Shōsōin document source
+text, which is not redistributed in this repository — see the "Data note" in
+README.md.

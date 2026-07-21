@@ -1,0 +1,13 @@
+﻿rel_pos,pid,pattern,matched,normalized,confidence,correct,has_own_date
+1,kid:610270021,年省略形,八月二日,天平勝宝六年八月二日,high,True,False
+2,kid:610270031,年省略形,八月七日,天平勝宝六年八月七日,high,True,False
+3,did:0,年省略形,十月廿日,天平勝宝六年十月廿日,high,True,False
+10,kid:605010011,年省略形,八月十五日,天平勝宝六年八月十五日,high,True,False
+11,kid:605010021,年月省略形,十六日,天平勝宝六年八月十六日,high,False,False
+12,kid:605010031,年月省略形,十七日,天平勝宝六年七月十七日,high,True,False
+13,kid:605010041,年月省略形,十九日,天平勝宝五年八月十九日,high,False,False
+14,kid:605010051,年月省略形,廿五日,天平勝宝五年七月廿五日,high,False,False
+15,kid:605010061,年月省略形,廿八日,天平勝宝六年八月廿八日,high,False,False
+16,kid:605010071,年省略形,九月二日,天平勝宝六年九月二日,high,True,False
+18,kid:605010091,年月省略形,四日,天平勝宝六年八月四日,high,False,False
+30,kid:610260032,年月省略形,六日,天平勝宝六年八月六日,high,False,False
