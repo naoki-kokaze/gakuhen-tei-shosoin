@@ -2,7 +2,7 @@
 
 Code, gold standard, and results supporting:
 
-> Naoki Kokaze, Satoru Nakamura, Ayano Kokaze, and Makoto Goto, "Date Normalisation at Semantic Document Boundaries: LLM Capabilities and Limits in Historical TEI Encoding," presented at TEI2026, Vancouver. B03 Team, MEXT Transformative Research Area (A) "The Creation of Historical Informatics."
+> Naoki Kokaze, Satoru Nakamura, Ayano Kokaze, and Makoto Goto, "Date Normalisation at Semantic Document Boundaries: LLM Capabilities and Limits in Historical TEI Encoding," presented at TEI2026, Vancouver. B03 Team, Grant in Aid for Transformative Research Areas (A) "Establishing the Digital History."
 
 Poster: [`publications/poster_tei2026_vancouver.pdf`](publications/poster_tei2026_vancouver.pdf)
 
